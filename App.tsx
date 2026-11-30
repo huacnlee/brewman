@@ -2,7 +2,7 @@ import { createAnimatedValue, effect, Image, token, keymap, reduceMotion, comput
 import appIcon from "./assets/icon.png";
 import eyesGlyph from "./src/ui/icons/eyes.svg";
 import { Menu } from "nsh/desktop";
-import { t } from "nsh/i18n";
+import { t, type TranslationKey } from "nsh/i18n";
 import { Checkbox, Dialog } from "nsh/base";
 import { brew, inventory, modify, type Package } from "./src/brew";
 import { Button, Chip, Field, KindTile, LetterIndex, NavItem, PackageRow, SearchField, Spinner, display, letterOf } from "./src/ui/controls";
@@ -15,7 +15,7 @@ import { motionTokens, revealOn } from "./src/ui/motion";
 import { TitleBar } from "./src/ui/TitleBar";
 import { NightScene } from "./src/ui/NightScene";
 
-type Section = {id: "all" | "Formula" | "Cask" | "updates"; label: string; icon: IconName};
+type Section = {id: "all" | "Formula" | "Cask" | "updates"; label: TranslationKey; icon: IconName};
 const sections: Section[] = [
   {id: "all", label: "nav.all", icon: "box"},
   {id: "Formula", label: "nav.formula", icon: "terminal"},
