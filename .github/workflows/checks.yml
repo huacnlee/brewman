@@ -10,7 +10,7 @@ concurrency:
   group: checks-${{ github.ref }}
   cancel-in-progress: true
 env:
-  NSH_VERSION: v0.9.0
+  NSH_VERSION: v0.10.0
 jobs:
   test:
     runs-on: macos-15
