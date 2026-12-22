@@ -1,7 +1,7 @@
 // The application menu (macOS's menu bar). Its labels follow the app's language: it is set again in an effect.
 import { effect, keymap } from "nsh";
 import { Application, Menu } from "nsh/desktop";
-import type { MenuEntry } from "./ui/menu";
+import type { MenuEntry } from "../ui/menu";
 import { t } from "nsh/i18n";
 import { links, openExternal } from "./links";
 

@@ -72,11 +72,14 @@ nsh build
 nsh test
 ```
 
+The folders follow [Nex](https://github.com/huacnlee/nex), as in the other NSH apps.
+
 - `App.tsx`: the window: title bar, sidebar, package table, inspector, uninstall dialog.
-- `src/brew.ts`: runs `brew` and parses its JSON.
+- `src/state/brew.ts`: runs `brew` and parses its JSON.
+- `src/state/links.ts`, `src/state/menu.ts`: the app's links, and the application and toolbar menus.
 - `src/ui/`: the app's styled controls, icons, motion tokens, the title bar and the `NightScene` shader.
 - `locales/`: UI text, `en.yml` and `zh-CN.yml` (read with `t()` from `nsh/i18n`).
-- `theme.json`: color tokens. `DESIGN.md`: design rules and the motion inventory.
+- `theme.json`: color tokens. `docs/DESIGN.md`: design rules and the motion inventory.
 - `website/`: the [project website](https://huacnlee.github.io/brewman/), which also serves `install.sh`.
 
 ### Release

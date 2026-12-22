@@ -24,7 +24,7 @@ Brewman is a macOS desktop utility for the packages Homebrew installed. Design s
   `font-mono` with tabular figures.
 - **Spacing.** 4 / 8 / 12 / 16 / 20 / 24. Sidebar 208 wide (184 compact), inspector 300 (248 compact), header 52,
   table header 32, rows 44, status bar 28, nav items 30.
-- **App icon.** `assets/icon.svg` → `assets/icon.png` (1024): the watcher's two glowing gold eyes on a night square.
+- **App icon.** `assets/icon/icon.svg` → `assets/icon/icon.png` (1024): the watcher's two glowing gold eyes on a night square.
   The same eyes are the brand mark in the title bar and on the website.
 
 ## Layout
