@@ -36,7 +36,7 @@
     }
   },
   "appearance": "dark",
-  "icon": "assets/icon.png",
+  "icon": "assets/icon/icon.png",
   "dependencies": {
     "nsh-icon": "^0.2.5",
     "nsh-icon-lucide": "^0.2.5"
