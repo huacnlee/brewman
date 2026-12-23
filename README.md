@@ -44,7 +44,8 @@ To remove it, quit Brewman and delete `~/Applications/Brewman.app`.
 
 ### From source
 
-Install the `nsh` CLI from [nsh.dev](https://nsh.dev/docs/installation), then clone the repository and run Brewman:
+Install the `nsh` CLI from [nsh.dev](https://nsh.dev/docs/installation) and [Rust](https://rustup.rs) (the first run
+compiles the icon package), then clone the repository and run Brewman:
 
 ```sh
 git clone https://github.com/huacnlee/brewman.git

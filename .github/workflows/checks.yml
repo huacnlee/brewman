@@ -10,16 +10,25 @@ concurrency:
   group: checks-${{ github.ref }}
   cancel-in-progress: true
 env:
-  NSH_VERSION: v0.10.0
+  NSH_VERSION: v0.11.0
 jobs:
   test:
     runs-on: macos-15
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: native-shell/setup-nsh@v1
         with:
           version: ${{ env.NSH_VERSION }}
+      # nsh compiles the icon package and the hosts that hold it, about 18 minutes from nothing.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.nsh/nshms
+            ~/.nsh/builds
+            ~/.nsh/target
+          key: nsh-rust-${{ runner.os }}-${{ runner.arch }}-${{ env.NSH_VERSION }}-${{ hashFiles('nsh.lock') }}
       - run: nsh check
       - run: nsh build
       - run: nsh test
