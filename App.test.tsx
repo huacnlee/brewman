@@ -64,6 +64,8 @@ test("persists the background choice and restores it on startup", async () => {
   await app.press("Menu");
   await app.press("Hide Background");
   await app.waitUntil(() => app.storage().showNightScene === "false");
+  // NSH 0.11 keeps the items of a menu that is opened again while it still fades out
+  await app.waitUntil(() => !app.texts().includes("Hide Background"));
   await app.press("Menu");
   await app.press("Show Background");
   await app.waitUntil(() => app.storage().showNightScene === "true");
