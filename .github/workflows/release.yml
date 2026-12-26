@@ -14,7 +14,7 @@ concurrency:
   group: release-${{ github.ref }}
   cancel-in-progress: false
 env:
-  NSH_VERSION: v0.11.0
+  NSH_VERSION: v0.11.1
 jobs:
   build:
     strategy:
